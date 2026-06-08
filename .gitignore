@@ -39,7 +39,8 @@ bench/**/*.json
 tmp/models
 /build/exo
 /.agents
-/.claude/skills
-/.claude
+/.claude/*
+!/.claude/skills
+!/.claude/agents
 /.codex
 skills-lock.json
